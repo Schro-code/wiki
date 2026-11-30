@@ -43,5 +43,4 @@ Wiki/
 ## Not in this repo
 
 - `labs/` — independent git repos with hands-on experiments
-- `projects/` — private work project notes (meetings, decisions)
 - `raw/` — raw source files ingested into wiki pages

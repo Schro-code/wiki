@@ -353,3 +353,15 @@ New domain: azure. Translated (Spanish to English) from the personal vault folde
 ## [2026-11-26] ingest | AWS — new domain, 14 pages from the AWS training labs (Lab 2 VPC and EC2, Lab 4 high availability)
 
 New domain: aws. Pages written from a guided hands-on learning session (concepts, quiz and troubleshooting) while doing AWS training Labs 2 and 4; no raw/ file, so `sources` stays empty. 14 pages created plus `aws/index.md`: regions and AZs, VPC, subnets, route tables, internet gateway, security groups, EC2, AMI and user data, EC2 reachability checklist, application load balancer, target groups and health checks, launch templates, Auto Scaling groups, horizontal scaling and high availability. Registered tag #aws; updated root index and README. Contradictions with existing pages: none (links to system-design/ip-addresses for CIDR). Lab 4 was still in progress at the time of writing (targets unhealthy because the app was not listening); the troubleshooting guidance is generic, not a recorded resolution. Candidate pages: IAM roles and instance profiles, S3, DynamoDB, CloudWatch, Network ACLs, Elastic IP.
+
+## [2026-11-30] refactor | Archived projects/ — work project state leaves the Wiki
+
+Moved the whole `projects/` folder (cerebro, lupe-v2, lupe-v3, ia-voz, ia-dailies, meetings, utopia stub; it was its own local git repo) to `Obsidian Vault/Archive/wiki-projects/`. New rule: the Wiki holds general concepts only, never project state; work knowledge lives in each project repo (see `hub/knowledge.md`). Before archiving, the Cerebro operativas summary, three backlog items and the Cerebro-related points from ia-dailies were copied into `ecosistema-documental` (`Contexto/`, `Backlog.md`). Removed the `projects` row from `index.md`, the projects steps from the session ritual and the projects sections from `CLAUDE.md` and `README.md`. Log entries left untouched (append-only rule). Also: the vault `Azure/` folder was deleted; `azure/` here is now the only copy.
+
+## [2026-11-30] fix | Correction to the previous entry
+
+The Cerebro and ia-dailies content was not kept in `ecosistema-documental` after all (obsolete, user's call). Only the SharePoint link of the POC site was added there, to `POCs/POC-001`.
+
+## [2026-11-30] delete | Old projects/ notes deleted
+
+The archived `projects/` notes (moved earlier today to `Obsidian Vault/Archive/wiki-projects/`) were deleted as obsolete, together with that local git repo. Updated `tags.md` and `CLAUDE.md`.
