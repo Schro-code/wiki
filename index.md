@@ -17,7 +17,6 @@ Wiki entry point. Read this file at the start of each session to understand what
 | [[harness/index\|harness]] | AI agent harness — the scaffolding layer that wraps LLMs into acting agents |
 | [[system-design/index\|system-design]] | System design fundamentals: networking, protocols, infrastructure patterns |
 | [[labs/index\|labs]] | Hands-on learning labs — each one puts wiki concepts into practice |
-| [[projects/index\|projects]] | Work project knowledge bases — meetings, notes, decisions, context per project |
 | [[graphrag/index\|graphrag]] | Microsoft GraphRAG — complete reference: pipeline, prompt tuning, and all three query modes |
 | [[neo4j/index\|neo4j]] | Neo4j graph database — data model, Cypher query language, and core concepts |
 | [[rag/index\|rag]] | Retrieval-Augmented Generation — chunking, embeddings, vector databases, hybrid search, filtered search, retrieval metrics |

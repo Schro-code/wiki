@@ -8,7 +8,7 @@ Never invent a new tag without adding it here first.
 | #harness | Pages about the scaffolding layer that wraps an LLM: core loop, context management, tool execution, agent infrastructure |
 | #kubernetes | Pages about Kubernetes concepts, commands, configuration, and tooling (kubectl, kustomize, minikube, etc.) |
 | #labs | Index and references to hands-on learning labs in `labs/` |
-| #projects | Index and references to work project knowledge bases in `projects/` |
+| #projects | Deprecated (2026-11-30): the work project notes were deleted. Do not use |
 | #graphrag | Pages about GraphRAG: the core pattern, graph construction pipeline, local/global search, Microsoft GraphRAG implementation |
 | #neo4j | Pages about Neo4j: graph database concepts, Cypher query language, data modeling, and use cases |
 | #system-design | Pages about system design fundamentals: networking, protocols, IP addressing, communication patterns, infrastructure |
