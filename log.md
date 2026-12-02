@@ -365,3 +365,11 @@ The Cerebro and ia-dailies content was not kept in `ecosistema-documental` after
 ## [2026-11-30] delete | Old projects/ notes deleted
 
 The archived `projects/` notes (moved earlier today to `Obsidian Vault/Archive/wiki-projects/`) were deleted as obsolete, together with that local git repo. Updated `tags.md` and `CLAUDE.md`.
+
+## [2026-12-01] fix | Restored files deleted by the vault repo
+
+On 2026-11-30 at 17:21 a checkout + `git pull --ff-only` in the parent vault repo (which tracked `Wiki/` until commit `58d9581`) deleted 38 files from the working tree: `CLAUDE.md`, `index.md`, `log.md`, `tags.md` and the rag, system-design, kubernetes, neo4j, graphrag, harness, agent-knowledge and synthesis domains. Restored them from the Wiki's last commit. The 15 `raw/` sources (ignored by this repo) were restored from vault commit `5b066c3`; added the missing Agentic Design Patterns row to `raw/index.md`. Edits made to the deleted files after commit `1be9caa` (2026-11-30 17:04) were never committed and are lost. Local `main` moved to `origin/main` (PR #10 merge).
+
+## [2026-12-01] create | AWS identity and access (from a /learn session)
+
+Eight new pages in `aws/`: `aws-accounts`, `aws-api-request-signing`, `aws-credentials`, `iam-roles`, `iam-identity-center`, `aws-sso-login-flow`, `aws-cli-profiles`, `aws-access-troubleshooting`. Added an "Identity and access" section with a reading order to `aws/index.md` and updated the aws row in `index.md`. No raw source; facts on session durations and `AWSReservedSSO_` roles checked against the IAM Identity Center docs. Candidates: regions in depth, SCPs, CloudTrail.
